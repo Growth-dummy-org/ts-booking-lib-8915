@@ -1,0 +1,14 @@
+{
+  "name": "ts-booking-lib-8915",
+  "version": "0.1.2",
+  "description": "TypeScript booking utility library",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "private": true,
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.3"
+  }
+}
